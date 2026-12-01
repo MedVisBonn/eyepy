@@ -21,7 +21,7 @@ repos:
       additional_dependencies: [toml]
       args: [--style, google]
 - repo: https://github.com/commitizen-tools/commitizen
-  rev: v4.19.3
+  rev: v4.20.1
   hooks:
     - id: commitizen
       stages:
